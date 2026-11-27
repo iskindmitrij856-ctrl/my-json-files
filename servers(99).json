@@ -1,0 +1,30 @@
+[
+    {
+        "online": "55",
+        "maxonline": "1000",
+        "color": "FFFF00",
+        "x2": "false",
+        "key": "1424",
+        "name": "TAMBOV",
+        "firstname": "TAMBOV",
+        "secondname": "",
+        "url": "tambov.blackrussia.online",
+        "ip": "5.182.4.101",
+        "port": "4241"
+
+    },
+    {
+        "online": "89",
+        "maxonline": "1000",
+        "color": "000080",
+        "x2": "false",
+        "key": "1424",
+        "name": "GROZNY",
+        "firstname": "GROZNY",
+        "secondname": "",
+        "url": "grozny.blackrussia.online",
+        "ip": "5.182.4.101",
+        "port": "4241"
+
+    }
+]
